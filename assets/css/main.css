@@ -208,3 +208,5 @@ nav .wrap{position:relative}
 .link-orange{color:var(--orange);font-weight:700;text-decoration:none}
 .link-orange-inline{color:var(--orange);font-weight:700}
 .gauge-title{color:#fff;font-size:19px;margin-bottom:6px;font-family:'Barlow Condensed';text-transform:uppercase;letter-spacing:.02em;display:block}
+
+@media(max-width:900px){.mobile-menu:not(.open){box-shadow:none}}
