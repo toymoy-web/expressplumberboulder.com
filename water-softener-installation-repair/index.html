@@ -247,6 +247,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 
 <style id="service-hero-call-fit">.service-hero-early-call{display:none} .service-hero-early-call.service-hero-call-all{display:block;margin-block:.65rem .8rem} @media(max-width:600px){.service-hero-early-call{display:block;margin-block:.65rem .8rem}} .service-hero-early-call a{display:inline-flex;align-items:center;justify-content:center;max-inline-size:100%;min-block-size:44px;box-sizing:border-box;padding:.45rem 1rem;border:2px solid #fff;border-radius:.45rem;background:#224059;color:white;font:inherit;font-weight:750;text-decoration:none}</style>
 <style id="dispatch-content-width">main>#body-dispatch{box-sizing:border-box;width:calc(100% - 48px);max-width:1132px;margin-inline:auto}</style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.05rem,1.6vw,1.4rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -336,15 +341,17 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <div class="herocall"><div class="lbl">Talk to a Plumber.</div><div class="num">(303) 552-3896</div><a class="btn" href="tel:+13035523896">Call Now</a></div>
 </div></div>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-brand" aria-labelledby="leadsmart-intake-brand-title">
 <h2 id="leadsmart-intake-brand-title">Water softener label</h2>
 <p>Aquasure and Whirlpool are examples of softener brands. State whether you are adding a softener or asking about a unit already installed, and tell us the label if you can read it.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Want to talk through the plumbing problem?</strong><p class="body-dispatch-text">Tell us what is affected, when the problem started and the ZIP code for the job.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <div class="kick">Why This Happens in Boulder.</div><h2>Why It Happens Here.</h2>
 <p>We hear this question often from <a href="/gunbarrel/">Gunbarrel</a> homeowners whose original 1970s-80s fixtures are starting to show scale buildup. Front Range water hardness varies somewhat by neighborhood and source, but Boulder's water is hard enough overall that softener systems earn their keep here, particularly for extending the life of water heaters and reducing scale buildup in tankless units and fixtures.</p><p>Homes on the city water system and homes on a private well within Boulder County can see meaningfully different hardness levels, so we test rather than assume based on neighborhood alone.</p><p>Any system we install meets recognized water treatment performance standards for softener capacity and salt efficiency, rather than an off-brand unit with no real testing behind its claims.</p>
