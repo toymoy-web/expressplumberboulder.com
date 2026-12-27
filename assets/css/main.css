@@ -228,3 +228,6 @@ nav .wrap{position:relative}
 .np-table thead th{background:var(--navy);color:#fff;font-family:'Barlow Condensed';text-transform:uppercase;letter-spacing:.03em;font-size:15px}
 .np-table tbody th{font-weight:600;color:var(--navy)}
 .np-table tbody tr:nth-child(even){background:var(--ice)}
+
+/* keep tables on the problem pages inside the screen on phones */
+@media (max-width:768px){table.np-fit{min-width:0 !important;width:100% !important;table-layout:auto}table.np-fit th,table.np-fit td{overflow-wrap:anywhere;word-break:normal}}
