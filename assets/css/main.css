@@ -219,3 +219,12 @@ nav .wrap{position:relative}
 .resbox .res p{font-size:.95rem;line-height:1.55;margin:0}
 .resbox .resnote{font-size:.9rem;opacity:.85}
 @media(max-width:768px){.resbox .resgrid{grid-template-columns:1fr}}
+
+/* nano service pages: comparison table */
+.np-table-wrap{overflow-x:auto;margin:18px 0 28px}
+.np-table{width:100%;border-collapse:collapse;font-size:14.5px;background:#fff;border:1px solid var(--bline)}
+.np-table caption{text-align:left;font-size:13px;color:#3E5468;padding:0 0 8px}
+.np-table th,.np-table td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--bline)}
+.np-table thead th{background:var(--navy);color:#fff;font-family:'Barlow Condensed';text-transform:uppercase;letter-spacing:.03em;font-size:15px}
+.np-table tbody th{font-weight:600;color:var(--navy)}
+.np-table tbody tr:nth-child(even){background:var(--ice)}
